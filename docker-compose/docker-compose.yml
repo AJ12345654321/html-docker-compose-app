@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: dockerfiles/dockerfile.web
+    image: ghcr.io/aj12345654321/html-docker-app:latest
+    container_name: html-docker-app
+    ports:
+      - "8080:80"
